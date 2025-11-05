@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Aneeq Ali - Portfolio</title>
+
+  <style>
+    /* ===== General Styling ===== */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #0f0f0f, #2b2b2b);
+      color: #eaeaea;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: #f0f0f0;
+    }
+
+    nav a {
+      color: #b0b0b0;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      max-width: 1000px;
+      margin: 50px auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 20px;
+      background-image: url('https://images.pexels.com/photos/3748221/pexels-photo-3748221.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500');
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .intro h2 {
+      margin: 10px 0 5px;
+      font-size: 1.8rem;
+      color: #f2f2f2;
+    }
+
+    .intro p {
+      color: #c0c0c0;
+      font-size: 1rem;
+      line-height: 1.5;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    }
+
+    section h2 {
+      color: #00adb5;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      color: #c0c0c0;
+      line-height: 1.6;
+    }
+
+    /* ===== Skills Grid ===== */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      color: #eaeaea;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .skill:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #00adb5, #393e46);
+      color: #121212;
+    }
+
+    /* ===== Responsive Button ===== */
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #00adb5, #393e46);
+      color: #121212;
+      font-weight: bold;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s, opacity 0.2s;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-3px);
+    }
+
+    /* ===== Contact Section ===== */
+    .contact-info {
+      line-height: 1.8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #9aa6b2;
+      font-size: 0.9rem;
+      margin-top: 20px;
+    }
+
+    /* ===== Responsive Design ===== */
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Syed Aneeq Ali</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="avatar"></div>
+    <div class="intro">
+      <h2>Hello, I'm Syed Aneeq Ali </h2>
+      <p>
+        A Web Engineering student passionate about creating modern, responsive, and user-friendly websites
+        using only HTML and CSS.
+      </p>
+      <a href="#contact" class="btn">📩 Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm currently studying Web Engineering and exploring front-end technologies.
+      My goal is to develop elegant websites that balance functionality and simplicity.
+      I focus on crafting code that is clean, responsive, and easy to maintain.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>Here are some of the tools and technologies I’m learning:</p>
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">UI Design Basics</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p class="contact-info">
+      📧 Email: <a href="mailto:aneeqali4812@gmail.com" style="color:#00adb5;text-decoration:none;">aneeqali4812@gmail.com</a><br>
+      🌐 Portfolio: <a href="#" style="color:#00adb5;text-decoration:none;">github.com/syed-aneeq-alii</a><br>
+      📍 Location: Karachi, Pakistan
+    </p>
+    <a href="#top" class="btn">⬆ Back to Top</a>
+  </section>
+
+  <footer>
+     Syed Aneeq Ali - Web Engineering Assignment
+  </footer>
+</body>
+</html>
